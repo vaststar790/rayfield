@@ -529,8 +529,6 @@ h3 { margin: 0; letter-spacing: -.01em; }
   background: var(--signal);
   box-shadow: 0 0 5px var(--signal);
 }
-.model-visual--concept .frame-marks { --mark: rgba(10, 13, 18, .6); }
-
 .hero-car {
   display: block;
   position: relative;
@@ -748,30 +746,9 @@ h3 { margin: 0; letter-spacing: -.01em; }
   background-color: var(--panel-deep);
   background-image: radial-gradient(70% 90% at 50% 50%, rgba(112, 138, 170, .12), transparent 74%);
 }
-/* 设计档案原版：保留原图黄 / 白双色底，不再加深色图鉴背景与压暗遮罩 */
-.model-visual--concept {
-  background-color: #ffffff;
-  background-image: none;
-}
-.model-visual--concept::before { background: none; }
-/* 原版亮底上的角标改用深色胶囊底衬，保证对比度与另两个面板一致 */
-.model-visual--concept .panel-index,
-.model-visual--concept .panel-visual-note {
-  padding: 7px 11px;
-  background: var(--chip-bg);
-  border: 1px solid rgba(255, 255, 255, .16);
-  border-radius: 2px;
-  text-shadow: none;
-}
-.model-visual--concept .panel-index {
-  top: 18px; left: 20px;
-  color: #e9c877;
-}
-.model-visual--concept .panel-visual-note {
-  right: 20px; bottom: 18px;
-  color: rgba(238, 242, 246, .88);
-}
-.model-visual--concept::after { background: var(--panel-deep); }
+/* 三款车统一深色图鉴底。原「设计档案」白底早已不配 3:1 的实拍图：
+   object-fit: contain 的上下留白会变成两条白带，角标黑胶囊浮在白底上，
+   移动端尤其明显（圣剑面板）。统一深底后留白与图片暗部同色，角标回到文字投影。 */
 
 /* 图下方：左侧文案 + 右侧参数 */
 .model-info {
