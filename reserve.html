@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="background-color:#0b0d10">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="预约雷菲尔德私人品鉴：古德伍德展厅、一对一专属顾问、交付与定制配额。">
+<meta name="color-scheme" content="dark">
+<title>预约品鉴 — RAYFIELD INTERNATIONAL</title>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reserve">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ============ 技术图标 ============ -->
+<svg class="svg-defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="icon-dome" viewBox="0 0 32 32">
+      <path d="M3 22a13 13 0 0 1 26 0z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3 22h26M16 9v13" stroke="currentColor" stroke-width="1.4" opacity=".6"/>
+    </symbol>
+    <symbol id="icon-coat" viewBox="0 0 32 32">
+      <path d="M16 3 29 10 16 17 3 10z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3 17 16 24 29 17M3 23 16 30 29 23" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".65"/>
+    </symbol>
+    <symbol id="icon-auto" viewBox="0 0 32 32">
+      <rect x="8" y="8" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M13 3v5M19 3v5M13 24v5M19 24v5M3 13h5M3 19h5M24 13h5M24 19h5" stroke="currentColor" stroke-width="1.4" opacity=".65"/>
+      <circle cx="16" cy="16" r="3" fill="currentColor" fill-opacity=".25" stroke="currentColor" stroke-width="1.2"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ 顶部导航：居中徽标 + MENU + 预约 ============ -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <div class="header-left">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navDrawer">
+        <span class="menu-label">菜单</span>
+        <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line class="menu-line menu-line-1" x1="3" y1="7" x2="21" y2="7"/>
+          <line class="menu-line menu-line-2" x1="3" y1="13" x2="21" y2="13"/>
+          <line class="menu-line menu-line-3" x1="3" y1="19" x2="21" y2="19"/>
+        </svg>
+      </button>
+    </div>
+    <a class="brand" href="./index.html" aria-label="Rayfield International — 返回首页" title="返回首页">
+      <img class="brand-mark" src="images/rayfield-logo.png" alt="Rayfield 飞翼徽标" width="1100" height="325">
+    </a>
+    <div class="header-right">
+      <a class="btn btn-sm btn-primary header-cta" href="./reserve.html">预约品鉴</a>
+    </div>
+  </div>
+</header>
+
+<!-- 导航抽屉置于 header 之外，避免 sticky 包含块把 fixed 抽屉压缩到 header 高度 -->
+<div class="nav-drawer" id="navDrawer" role="dialog" aria-modal="true" aria-label="主导航" hidden>
+    <div class="nav-drawer-backdrop" data-drawer-close></div>
+    <nav class="nav-drawer-panel" aria-label="主导航">
+      <div class="drawer-top">
+        <span class="drawer-code">RF / NAVIGATION</span>
+        <button class="icon-btn nav-drawer-close" type="button" data-drawer-close aria-label="关闭导航菜单">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <ol class="drawer-links">
+        <li><a href="./index.html"><small>01</small>首页 <em>HOME</em></a></li>
+        <li><a href="./models.html"><small>02</small>车型 <em>MODELS</em></a></li>
+        <li><a href="./technology.html"><small>03</small>技术 <em>TECHNOLOGY</em></a></li>
+        <li><a href="./heritage.html"><small>04</small>传承 <em>HERITAGE</em></a></li>
+        <li><a href="./reserve.html" aria-current="page"><small>05</small>预约品鉴 <em>RESERVE</em></a></li>
+        <li><a href="./download.html"><small>06</small>下载 <em>DOWNLOAD</em></a></li>
+      </ol>
+      <div class="drawer-foot"><span>GOODWOOD, ENGLAND</span><span>51°06′N / 0°44′W</span></div>
+    </nav>
+</div>
+
+<main id="main">
+  <section class="reserve-hero">
+    <div class="container">
+      <p class="eyebrow reveal">04 <span class="sep">/</span> PRIVATE VIEWING</p>
+      <h1 class="reveal">预约私人品鉴<span class="dot">.</span></h1>
+      <p class="lead reveal">每一台雷菲尔德，都始于古德伍德的一次会面。</p>
+      <div class="page-head-index reveal">RF <b>/</b> BY APPOINTMENT ONLY <b>/</b> RF-01</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container reserve-layout">
+      <div class="reserve-panel reveal">
+        <h2>品鉴登记</h2>
+        <p class="panel-note">提交意向后，专属顾问将在两个工作日内与您确认到访安排。您的信息仅用于本次品鉴预约的联络。</p>
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <div class="field">
+            <label for="f-name">称呼</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="如何称呼您" required>
+            <span class="field-error" data-error-for="f-name"></span>
+          </div>
+          <div class="field">
+            <label for="f-contact">联系方式</label>
+            <input id="f-contact" name="contact" type="text" inputmode="email" autocomplete="email" placeholder="邮箱或电话" required>
+            <span class="field-error" data-error-for="f-contact"></span>
+          </div>
+          <div class="field">
+            <label for="f-model">意向车型</label>
+            <select id="f-model" name="model" required>
+              <option value="">请选择</option>
+              <option value="excalibur">Excalibur · 圣剑（浮空车）</option>
+              <option value="aerondight">Aerondight S9 · 湖女之剑</option>
+              <option value="caliburn">Caliburn · 石中剑</option>
+            </select>
+            <span class="field-error" data-error-for="f-model"></span>
+          </div>
+          <div class="field">
+            <label for="f-note">备注 <em>选填</em></label>
+            <textarea id="f-note" name="note" rows="3" placeholder="偏好的到访时间或其它需求"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" id="submitBtn">提交预约申请</button>
+          <p class="form-success" id="formSuccess" role="status" hidden></p>
+        </form>
+      </div>
+
+      <div class="reserve-aside reveal">
+        <section class="reserve-info" id="showroom">
+          <h3>古德伍德私人展厅</h3>
+          <p>私人展厅位于英格兰西萨塞克斯郡古德伍德，仅接待已预约的客户及其随行人员，以保证每一次到访都拥有完整的私密性与从容的时间。</p>
+          <p>从车型影像资料的查阅，到 CrystalCoat™ 涂装、内饰材质与特别版本细节的选定，专属顾问将全程陪同。</p>
+          <dl>
+            <div><dt>ADDRESS</dt><dd>Goodwood, West Sussex, England</dd></div>
+            <div><dt>COORDINATES</dt><dd>51°06′N / 0°44′W</dd></div>
+            <div><dt>ADMISSION</dt><dd>仅接待预约客户 · BY APPOINTMENT ONLY</dd></div>
+          </dl>
+        </section>
+        <section class="reserve-info" id="advisor">
+          <h3>专属顾问联络</h3>
+          <p>每一位雷菲尔德客户均由一位专属顾问对接，负责品鉴安排、配置确认、交付进度与后续联络，全程不经第三方或代理渠道转接。</p>
+          <p>提交联络意向后，顾问将在两个工作日内与您取得联系，确认偏好的沟通方式与时间。</p>
+          <dl>
+            <div><dt>SERVICE</dt><dd>一对一专属顾问 · 全程陪同</dd></div>
+            <div><dt>RESPONSE</dt><dd>两个工作日内确认联络安排</dd></div>
+          </dl>
+        </section>
+        <section class="reserve-info" id="quota">
+          <h3>交付与定制配额</h3>
+          <p>Excalibur 全球制造 100 台，按配额分配，不设公开订购窗口。Aerondight S9 与 Caliburn 的交付同样依据工坊排产次序安排。</p>
+          <p>CrystalCoat™ 提供车身外观的实时改写能力；内饰材质、配色与特别版本细节，均可在交付前由客户与顾问共同确定。</p>
+          <dl>
+            <div><dt>EXCALIBUR</dt><dd>全球 100 台 · 配额分配</dd></div>
+            <div><dt>DELIVERY</dt><dd>排产节点与预计时间于订单确认时提供</dd></div>
+          </dl>
+        </section>
+        <span class="reserve-seal">GOODWOOD <b>/</b> EST. 21ST C. <b>/</b> RF-01</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="footer-logo" href="./index.html" aria-label="Rayfield International — 返回首页" title="返回首页">
+        <img class="brand-mark" src="images/rayfield-logo.png" alt="Rayfield 飞翼徽标" width="1100" height="325" loading="lazy" decoding="async">
+      </a>
+      <p class="footer-tagline">英国 · 古德伍德 · 创立于 21 世纪<br>只为最挑剔的客户制造豪华载具。</p>
+      <p class="footer-coord">51°06′N <span>/</span> 0°44′W</p>
+    </div>
+    <div class="footer-col">
+      <h3>车型</h3>
+      <a href="./models.html?model=excalibur">Excalibur 圣剑</a>
+      <a href="./models.html?model=aerondight">Aerondight S9 湖女之剑</a>
+      <a href="./models.html?model=caliburn">Caliburn 石中剑</a>
+      <a href="./models.html#model-specs">参数对照</a>
+    </div>
+    <div class="footer-col">
+      <h3>探索</h3>
+      <a href="./technology.html">CrystalDome / CrystalCoat</a>
+      <a href="./heritage.html">品牌传承</a>
+      <a href="./heritage.html#faq">常见问题</a>
+      <a href="./reserve.html">私人品鉴</a>
+      <a href="./download.html">手机客户端下载 <span class="sep">/</span> DOWNLOAD</a>
+    </div>
+    <div class="footer-col">
+      <h3>客户服务</h3>
+      <a href="./reserve.html#showroom">古德伍德私人展厅</a>
+      <a href="./reserve.html#advisor">专属顾问联络</a>
+      <a href="./reserve.html#quota">交付与定制配额</a>
+      <a href="./reserve.html">预约私人品鉴</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2077 RAYFIELD INTERNATIONAL LTD. <span class="sep">·</span> GOODWOOD, ENGLAND <span class="sep">·</span> ALL RIGHTS RESERVED.</p>
+    <div class="footer-legal"><a href="#top" class="to-top">返回顶部 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+  </div>
+  <div class="container legal-details">
+    <details id="privacy"><summary>隐私声明</summary><p>雷菲尔德国际仅在您主动提交品鉴预约时收集称呼、联系方式、意向车型与备注，用途仅为安排私人品鉴及顾问联络。我们不会向第三方出售、出租或披露您的个人信息。您可随时要求查询、更正或删除所登记的信息，亦可撤回此前的联络授权。信息保留以完成品鉴安排与订单履约所需为限。</p></details>
+    <details id="terms"><summary>使用条款</summary><p>厂方发布的车型影像、技术参数与参考价格仅供客户在预约品鉴前初步了解，最终以交付配置单与订单确认文件为准。厂方尚未公开的数据项以「—」表示。参考价格不含定制选项、税费与交付相关费用。RAYFIELD、飞翼徽标及相关车型名称均为雷菲尔德国际的商标或商业标识，未经书面许可不得复制或用于商业用途。</p></details>
+    <details id="disclaimer"><summary>免责声明</summary><p>本站为向《赛博朋克 2077》致敬的非官方展示作品，与 CD PROJEKT RED 及 RAYFIELD INTERNATIONAL 无隶属或授权关系；全部内容仅用于设计演示，不涉及商业用途。</p></details>
+  </div>
+</footer>
+
+
+
+<script src="app.js"></script>
+</body>
+</html>

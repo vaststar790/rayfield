@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="background-color:#0b0d10">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Rayfield International — 英国古德伍德豪华载具制造商。Excalibur 浮空车、Aerondight S9 与 Caliburn。">
+<meta name="color-scheme" content="dark">
+<title>RAYFIELD INTERNATIONAL — 不为道路而生</title>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ============ 技术图标 ============ -->
+<svg class="svg-defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="icon-dome" viewBox="0 0 32 32">
+      <path d="M3 22a13 13 0 0 1 26 0z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3 22h26M16 9v13" stroke="currentColor" stroke-width="1.4" opacity=".6"/>
+    </symbol>
+    <symbol id="icon-coat" viewBox="0 0 32 32">
+      <path d="M16 3 29 10 16 17 3 10z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3 17 16 24 29 17M3 23 16 30 29 23" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".65"/>
+    </symbol>
+    <symbol id="icon-auto" viewBox="0 0 32 32">
+      <rect x="8" y="8" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M13 3v5M19 3v5M13 24v5M19 24v5M3 13h5M3 19h5M24 13h5M24 19h5" stroke="currentColor" stroke-width="1.4" opacity=".65"/>
+      <circle cx="16" cy="16" r="3" fill="currentColor" fill-opacity=".25" stroke="currentColor" stroke-width="1.2"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ 顶部导航：居中徽标 + MENU + 预约 ============ -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <div class="header-left">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navDrawer">
+        <span class="menu-label">菜单</span>
+        <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line class="menu-line menu-line-1" x1="3" y1="7" x2="21" y2="7"/>
+          <line class="menu-line menu-line-2" x1="3" y1="13" x2="21" y2="13"/>
+          <line class="menu-line menu-line-3" x1="3" y1="19" x2="21" y2="19"/>
+        </svg>
+      </button>
+    </div>
+    <a class="brand" href="./index.html" aria-label="Rayfield International — 返回首页" title="返回首页">
+      <img class="brand-mark" src="images/rayfield-logo.png" alt="Rayfield 飞翼徽标" width="1100" height="325">
+    </a>
+    <div class="header-right">
+      <a class="btn btn-sm btn-primary header-cta" href="./reserve.html">预约品鉴</a>
+    </div>
+  </div>
+</header>
+
+<!-- 导航抽屉置于 header 之外，避免 sticky 包含块把 fixed 抽屉压缩到 header 高度 -->
+<div class="nav-drawer" id="navDrawer" role="dialog" aria-modal="true" aria-label="主导航" hidden>
+    <div class="nav-drawer-backdrop" data-drawer-close></div>
+    <nav class="nav-drawer-panel" aria-label="主导航">
+      <div class="drawer-top">
+        <span class="drawer-code">RF / NAVIGATION</span>
+        <button class="icon-btn nav-drawer-close" type="button" data-drawer-close aria-label="关闭导航菜单">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <ol class="drawer-links">
+        <li><a href="./index.html" aria-current="page"><small>01</small>首页 <em>HOME</em></a></li>
+        <li><a href="./models.html"><small>02</small>车型 <em>MODELS</em></a></li>
+        <li><a href="./technology.html"><small>03</small>技术 <em>TECHNOLOGY</em></a></li>
+        <li><a href="./heritage.html"><small>04</small>传承 <em>HERITAGE</em></a></li>
+        <li><a href="./reserve.html"><small>05</small>预约品鉴 <em>RESERVE</em></a></li>
+        <li><a href="./download.html"><small>06</small>下载 <em>DOWNLOAD</em></a></li>
+      </ol>
+      <div class="drawer-foot"><span>GOODWOOD, ENGLAND</span><span>51°06′N / 0°44′W</span></div>
+    </nav>
+</div>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">RAYFIELD INTERNATIONAL <span class="sep">/</span> EST. 21ST CENTURY <span class="sep">/</span> GOODWOOD, ENGLAND</p>
+      <h1 id="hero-title" class="hero-title reveal">不为道路<br>而生<span class="dot">.</span></h1>
+      <p class="hero-lead reveal">雷菲尔德以顶级豪华轿车闻名于世。但再昂贵的车，也逃不过堵车。于是我们造了 <strong>Excalibur</strong> —— 一台让您准时、安全、且不失体面地抵达任何地方的豪华浮空车。</p>
+      <p class="hero-quote reveal">“To avoid the burden of traffic altogether for its loyal consumers, Rayfield engineered the Excalibur.”</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="./models.html">浏览车型<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-outline" href="./reserve.html">预约私人品鉴</a>
+        <a class="btn btn-outline" href="./download.html">下载手机客户端<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a>
+      </div>
+      <div class="hero-visual reveal">
+        <span class="frame-marks" aria-hidden="true"></span>
+        <span class="visual-tag">RF <b>/</b> EXCALIBUR <b>/</b> AERODYNE <b>/</b> PLATE 001</span>
+        <img class="hero-car" src="images/V_rayfield_excalibur_full.webp" alt="Rayfield Excalibur 圣剑豪华浮空车整车概览" width="931" height="304" fetchpriority="high" decoding="async">
+        <span class="visual-caption">NEOKITSCH <b>·</b> STYLE AND SUBSTANCE</span>
+      </div>
+      <dl class="hero-stats reveal">
+        <div><dt>2076</dt><dd>首台浮空车问世</dd></div>
+        <div><dt>100</dt><dd>Excalibur 全球限量</dd></div>
+        <div><dt>4</dt><dd>座舱席位</dd></div>
+        <div><dt>UK</dt><dd>英国古德伍德制造</dd></div>
+      </dl>
+    </div>
+    <a class="scroll-hint" href="#teaser" aria-label="向下滚动到车型">SCROLL <span></span></a>
+  </section>
+
+  <section class="showcase-section" id="teaser" aria-labelledby="teaser-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">01 <span class="sep">/</span> THE COLLECTION</p>
+        <h2 id="teaser-title">以传说之剑，为每一台车命名</h2>
+        <p class="section-sub">三款车型，两种行走于地面，一种离开地面。每一台都出自古德伍德工坊，每一台都以不列颠传说中的神剑为名。向下滑动，逐一检阅。</p>
+      </div>
+    </div>
+
+    <!-- ============ 01 EXCALIBUR ============ -->
+    <article class="showcase-panel" id="car-excalibur" aria-labelledby="car-excalibur-title">
+      <div class="container showcase-inner">
+        <div class="showcase-copy">
+          <p class="showcase-code reveal">RF <b>/</b> 01 <b>/</b> AERODYNE</p>
+          <h3 class="showcase-title reveal" id="car-excalibur-title">EXCALIBUR</h3>
+          <p class="showcase-cn reveal">圣剑 · 豪华浮空车</p>
+          <p class="showcase-desc reveal">「这颗星球上最昂贵的合法上下载具」。全球限量 100 台的豪华浮空车，CrystalDome 风挡与全自动驾驶，让您准时、安全、且不失体面地抵达任何地方。</p>
+          <div class="showcase-actions reveal">
+            <a class="btn btn-primary" href="./models.html?model=excalibur">探索车型 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <div class="showcase-media reveal">
+          <span class="frame-marks" aria-hidden="true"></span>
+          <img class="showcase-car" src="images/V_rayfield_excalibur_full.webp" alt="Rayfield Excalibur 圣剑豪华浮空车整车概览" width="931" height="304" loading="lazy" decoding="async">
+          <span class="panel-index">01 / 03</span>
+          <span class="panel-visual-note">AERODYNE · GOODWOOD · 2076</span>
+        </div>
+      </div>
+      <dl class="container showcase-specs reveal" aria-label="Excalibur 圣剑关键参数">
+        <div><dt>类别</dt><dd>浮空车 <small>AERODYNE</small></dd></div>
+        <div><dt>产量</dt><dd>全球限量 100 台</dd></div>
+        <div><dt>乘员</dt><dd>4 名 <small>全自动驾驶</small></dd></div>
+        <div><dt>风挡</dt><dd>CrystalDome</dd></div>
+        <div><dt>设计</dt><dd>NEOKITSCH</dd></div>
+        <div><dt>参考价</dt><dd>配额制</dd></div>
+      </dl>
+    </article>
+
+    <!-- ============ 02 AERONDIGHT S9 ============ -->
+    <article class="showcase-panel showcase-panel--flip" id="car-aerondight" aria-labelledby="car-aerondight-title">
+      <div class="container showcase-inner">
+        <div class="showcase-copy">
+          <p class="showcase-code reveal">RF <b>/</b> 02 <b>/</b> FLAGSHIP</p>
+          <h3 class="showcase-title reveal" id="car-aerondight-title">AERONDIGHT S9</h3>
+          <p class="showcase-cn reveal">湖女之剑 · 旗舰超跑</p>
+          <p class="showcase-desc reveal">品牌旗舰超豪华跑车。血统级引擎与五星级顶层公寓般的内饰，CrystalDome 座舱在完全保留隐私的同时，为您呈现一整片全景视野。</p>
+          <div class="showcase-actions reveal">
+            <a class="btn btn-primary" href="./models.html?model=aerondight">探索车型 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <div class="showcase-media reveal">
+          <span class="frame-marks" aria-hidden="true"></span>
+          <img class="showcase-car" src="images/V_rayfield_aerondight_full.webp" alt="Rayfield Aerondight S9 湖女之剑整车概览" width="931" height="305" loading="lazy" decoding="async">
+          <span class="panel-index">02 / 03</span>
+          <span class="panel-visual-note">HYPERCAR · GOODWOOD · 2075</span>
+        </div>
+      </div>
+      <dl class="container showcase-specs reveal" aria-label="Aerondight S9 湖女之剑关键参数">
+        <div><dt>马力</dt><dd>950 <small>HP</small></dd></div>
+        <div><dt>极速</dt><dd>190 <small>mph</small></dd></div>
+        <div><dt>0—100</dt><dd>5.0 <small>s</small></dd></div>
+        <div><dt>驱动</dt><dd>RWD <small>后驱</small></dd></div>
+        <div><dt>座舱</dt><dd>2 座 <small>CrystalDome</small></dd></div>
+        <div><dt>参考价</dt><dd>€$ 225,000</dd></div>
+      </dl>
+    </article>
+
+    <!-- ============ 03 CALIBURN ============ -->
+    <article class="showcase-panel" id="car-caliburn" aria-labelledby="car-caliburn-title">
+      <div class="container showcase-inner">
+        <div class="showcase-copy">
+          <p class="showcase-code reveal">RF <b>/</b> 03 <b>/</b> HYPERCAR</p>
+          <h3 class="showcase-title reveal" id="car-caliburn-title">CALIBURN</h3>
+          <p class="showcase-cn reveal">石中剑 · 速度机器</p>
+          <p class="showcase-desc reveal">为偏爱爆发力的客户打造：喷火引擎、空气动力学车身、1,660 匹马力，驾驶它「像在地面上开喷气式飞机」。夜之城最快的合法上路车辆。</p>
+          <div class="showcase-actions reveal">
+            <a class="btn btn-primary" href="./models.html?model=caliburn">探索车型 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <div class="showcase-media reveal">
+          <span class="frame-marks" aria-hidden="true"></span>
+          <img class="showcase-car" src="images/V_rayfield_caliburn_full.webp" alt="Rayfield Caliburn 石中剑整车概览" width="924" height="305" loading="lazy" decoding="async">
+          <span class="panel-index">03 / 03</span>
+          <span class="panel-visual-note">HYPERCAR · GOODWOOD · 2070</span>
+        </div>
+      </div>
+      <dl class="container showcase-specs reveal" aria-label="Caliburn 石中剑关键参数">
+        <div><dt>马力</dt><dd>1,660 <small>HP</small></dd></div>
+        <div><dt>极速</dt><dd>211 <small>mph</small></dd></div>
+        <div><dt>0—100</dt><dd>4.3 <small>s</small></dd></div>
+        <div><dt>驱动</dt><dd>AWD <small>全轮驱动</small></dd></div>
+        <div><dt>整备质量</dt><dd>3,682 <small>lbs</small></dd></div>
+        <div><dt>参考价</dt><dd>€$ 157,000</dd></div>
+      </dl>
+    </article>
+
+    <div class="container showcase-foot reveal">
+      <p>需要横向对比三款车型？<a class="text-link text-link--sub" href="./models.html#model-specs">查看完整参数对照表 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="section cta-section" aria-labelledby="home-cta-title">
+    <div class="container cta-inner reveal">
+      <div class="cta-copy">
+        <p class="eyebrow">02 <span class="sep">/</span> PRIVATE VIEWING</p>
+        <h2 id="home-cta-title">银行账户可以见底，<br>品味不能<span class="dot">.</span></h2>
+        <p class="cta-sub">「品味，是唯一无法透支的东西。」</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="./reserve.html">预约私人品鉴<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline" href="./heritage.html">了解雷菲尔德</a>
+        </div>
+      </div>
+      <div class="cta-facts" aria-hidden="true">
+        <span class="cta-facts-label">GOODWOOD / PRIVATE SALON</span>
+        <dl>
+          <div><dt>ADDRESS</dt><dd>Goodwood, West Sussex<br>England</dd></div>
+          <div><dt>ADVISOR</dt><dd>一对一专属顾问<br>全程陪同</dd></div>
+          <div><dt>BY APPOINTMENT</dt><dd>仅接待预约客户<br>MON — FRI</dd></div>
+        </dl>
+        <span class="cta-facts-code">RF — 01 / 51°06′N 0°44′W</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="footer-logo" href="./index.html" aria-label="Rayfield International — 返回首页" title="返回首页">
+        <img class="brand-mark" src="images/rayfield-logo.png" alt="Rayfield 飞翼徽标" width="1100" height="325" loading="lazy" decoding="async">
+      </a>
+      <p class="footer-tagline">英国 · 古德伍德 · 创立于 21 世纪<br>只为最挑剔的客户制造豪华载具。</p>
+      <p class="footer-coord">51°06′N <span>/</span> 0°44′W</p>
+    </div>
+    <div class="footer-col">
+      <h3>车型</h3>
+      <a href="./models.html?model=excalibur">Excalibur 圣剑</a>
+      <a href="./models.html?model=aerondight">Aerondight S9 湖女之剑</a>
+      <a href="./models.html?model=caliburn">Caliburn 石中剑</a>
+      <a href="./models.html#model-specs">参数对照</a>
+    </div>
+    <div class="footer-col">
+      <h3>探索</h3>
+      <a href="./technology.html">CrystalDome / CrystalCoat</a>
+      <a href="./heritage.html">品牌传承</a>
+      <a href="./heritage.html#faq">常见问题</a>
+      <a href="./reserve.html">私人品鉴</a>
+      <a href="./download.html">手机客户端下载 <span class="sep">/</span> DOWNLOAD</a>
+    </div>
+    <div class="footer-col">
+      <h3>客户服务</h3>
+      <a href="./reserve.html#showroom">古德伍德私人展厅</a>
+      <a href="./reserve.html#advisor">专属顾问联络</a>
+      <a href="./reserve.html#quota">交付与定制配额</a>
+      <a href="./reserve.html">预约私人品鉴</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2077 RAYFIELD INTERNATIONAL LTD. <span class="sep">·</span> GOODWOOD, ENGLAND <span class="sep">·</span> ALL RIGHTS RESERVED.</p>
+    <div class="footer-legal"><a href="#top" class="to-top">返回顶部 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+  </div>
+  <div class="container legal-details">
+    <details id="privacy"><summary>隐私声明</summary><p>雷菲尔德国际仅在您主动提交品鉴预约时收集称呼、联系方式、意向车型与备注，用途仅为安排私人品鉴及顾问联络。我们不会向第三方出售、出租或披露您的个人信息。您可随时要求查询、更正或删除所登记的信息，亦可撤回此前的联络授权。信息保留以完成品鉴安排与订单履约所需为限。</p></details>
+    <details id="terms"><summary>使用条款</summary><p>厂方发布的车型影像、技术参数与参考价格仅供客户在预约品鉴前初步了解，最终以交付配置单与订单确认文件为准。厂方尚未公开的数据项以「—」表示。参考价格不含定制选项、税费与交付相关费用。RAYFIELD、飞翼徽标及相关车型名称均为雷菲尔德国际的商标或商业标识，未经书面许可不得复制或用于商业用途。</p></details>
+    <details id="disclaimer"><summary>免责声明</summary><p>本站为向《赛博朋克 2077》致敬的非官方展示作品，与 CD PROJEKT RED 及 RAYFIELD INTERNATIONAL 无隶属或授权关系；全部内容仅用于设计演示，不涉及商业用途。</p></details>
+  </div>
+</footer>
+
+
+
+<script src="app.js"></script>
+</body>
+</html>
